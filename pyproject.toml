@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pypulse-observability"
+version = "0.1.0"
+description = "Lightweight telemetry ingestion, statistical anomaly detection, and HTTP observability server."
+requires-python = ">=3.11"
+
+[project.scripts]
+pypulse = "pypulse.cli:main"
